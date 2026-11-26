@@ -68,6 +68,8 @@ function ReadingSection({ id, label, count, wide = false, children }) {
 export default function ReadingList() {
   const currentlyReading = useMemo(
     () => [
+      { title: 'The Spice-Box of Earth', author: 'Leonard Cohen' },
+      { title: 'Labyrinths', author: 'Jorge Luis Borges' },
       { title: 'The Complete Stories', author: 'Clarice Lispector' },
       { title: 'Taipei Travelogue', author: 'Yáng Shuāng-zǐ' },
       { title: 'One Hundred Years of Solitude', author: 'Gabriel García Márquez' },
@@ -77,6 +79,7 @@ export default function ReadingList() {
 
   const booksOpenInRoom = useMemo(
     () => [
+      { title: 'Other Short Stories', author: 'Fyodor Dostoevsky' },
       { title: 'Pictures from Brueghel', author: 'William Carlos Williams' },
       { title: 'Middlemarch', author: 'George Eliot' },
       { title: 'Chez toi en France', author: 'G. Brame and B. Tollu' },
