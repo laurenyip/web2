@@ -10,15 +10,6 @@ import './AlbumGallery.css'
 
 const GROOVE_RATIOS = [0.22, 0.32, 0.42, 0.52, 0.62, 0.72, 0.82]
 
-const PRIORITY_TOP = [
-  'you-seem-pretty-sad',
-  'london-calling',
-  'sour',
-  'stop-making-sense',
-  'graceland',
-  'your-name',
-]
-
 /** Albums — edit tracks, thoughts, and links in this list */
 const ALBUMS = [
   {
@@ -317,14 +308,62 @@ const ALBUMS = [
     link: 'https://open.spotify.com/album/17l7MIu0Jh0tdgK7or9ovw',
     tracks: ['Dug My Heart', '10,000 Emerald Pools', 'Electric Love'],
   },
+  {
+    id: 'everyone-for-ten-minutes',
+    artist: 'Bleachers',
+    image: '/images/albums/everyone-for-ten-minutes.jpg',
+    link: 'https://open.spotify.com/album/7fVpvNHItOKonMGgbhHL5o',
+    tracks: ['you and forever'],
+  },
+  {
+    id: 'how-to-quit-smoking',
+    artist: 'Dominic Fike',
+    image: '/images/albums/how-to-quit-smoking.jpg',
+    link: 'https://open.spotify.com/album/4JxUxYheA8Xs2dvEZTWsyg',
+  },
+  {
+    id: 'stick-around-for-joy',
+    artist: 'The Sugarcubes',
+    image: '/images/albums/stick-around-for-joy.jpg',
+    link: 'https://open.spotify.com/album/752HxjdGbf4OZRmsCQLmYp',
+  },
+  {
+    id: 'lifes-too-good',
+    artist: 'The Sugarcubes',
+    image: '/images/albums/lifes-too-good.jpg',
+    link: 'https://open.spotify.com/album/5I0rvDfkvXR89ext3Edr1j',
+  },
+  {
+    id: 'rubber-soul',
+    artist: 'The Beatles',
+    image: '/images/albums/rubber-soul.jpg',
+    link: 'https://open.spotify.com/album/50o7kf2wLwVmOTVYJOTplm',
+    tracks: ['In My Life'],
+  },
+  {
+    id: 'venus-and-mars',
+    artist: 'Wings',
+    image: '/images/albums/venus-and-mars.jpg',
+    link: 'https://open.spotify.com/album/4P12KrXWSN8CspOvIuD4rl',
+    tracks: ['Venus and Mars', 'Venus and Mars (Reprise)'],
+  },
+  {
+    id: 'bol4-puberty-book-bom',
+    artist: 'BOL4',
+    image: '/images/albums/bol4-puberty-book-bom.jpg',
+    link: 'https://open.spotify.com/album/4pR0eatWzDISWS8LHv5dzZ',
+  },
+  {
+    id: 'bol4-puberty-book-pum',
+    artist: 'BOL4',
+    image: '/images/albums/bol4-puberty-book-pum.jpg',
+    link: 'https://open.spotify.com/album/7bokVbwwFlYf6dqzdSUXEp',
+    tracks: ['Leo'],
+  },
 ]
 
 function sortAlbumsByArtist(albums) {
-  const top = PRIORITY_TOP.map((id) => albums.find((album) => album.id === id)).filter(Boolean)
-  const rest = albums
-    .filter((album) => !PRIORITY_TOP.includes(album.id))
-    .sort((a, b) => a.artist.localeCompare(b.artist, undefined, { sensitivity: 'base' }))
-  return [...top, ...rest]
+  return [...albums].sort((a, b) => a.artist.localeCompare(b.artist, undefined, { sensitivity: 'base' }))
 }
 
 // Two taps closer together than this count as a double tap.
