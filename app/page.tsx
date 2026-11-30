@@ -5,7 +5,7 @@ import { buildPageMetadata } from './metadata'
 
 export const metadata: Metadata = buildPageMetadata({
   description:
-    'how did you get here? let me show you my website!',
+    'lauren yip is a design engineer, artist, and explorer, currently based in vancouver, bc.',
   path: '/',
   image: '/images/home/og-preview-v3.png',
 })

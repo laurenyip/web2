@@ -360,6 +360,24 @@ const ALBUMS = [
     link: 'https://open.spotify.com/album/7bokVbwwFlYf6dqzdSUXEp',
     tracks: ['Leo'],
   },
+  {
+    id: 'getting-killed',
+    artist: 'Geese',
+    image: '/images/albums/getting-killed.jpg',
+    link: 'https://open.spotify.com/album/0eeXb23yMW6EaIgm63xxPC',
+  },
+  {
+    id: 'so-tonight-that-i-might-see',
+    artist: 'Mazzy Star',
+    image: '/images/albums/so-tonight-that-i-might-see.jpg',
+    link: 'https://open.spotify.com/album/5K18gTgac0q6Jma5HkV1vA',
+  },
+  {
+    id: 'sunburn',
+    artist: 'Dominic Fike',
+    image: '/images/albums/sunburn.jpg',
+    link: 'https://open.spotify.com/album/2T7LuxZRr6SQMgABLtoYTH',
+  },
 ]
 
 function sortAlbumsByArtist(albums) {

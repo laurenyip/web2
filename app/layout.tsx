@@ -8,7 +8,7 @@ import './globals.css'
 
 export const metadata: Metadata = {
   title: "lauren yip's website",
-  description: "Lauren Yip's personal website",
+  description: "lauren yip is a design engineer, artist, and explorer, currently based in vancouver, bc.",
   metadataBase: new URL('https://laurenyip.com'),
   icons: {
     icon: [

@@ -68,6 +68,7 @@ function ReadingSection({ id, label, count, wide = false, children }) {
 export default function ReadingList() {
   const currentlyReading = useMemo(
     () => [
+      { title: 'The Age of Innocence', author: 'Edith Wharton' },
       { title: 'The Spice-Box of Earth', author: 'Leonard Cohen' },
       { title: 'Labyrinths', author: 'Jorge Luis Borges' },
       { title: 'The Complete Stories', author: 'Clarice Lispector' },
